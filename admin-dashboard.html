@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Vocaal Ensemble Resonanz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin-styles.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>Admin Dashboard</h1>
+            <button id="logout-button" class="admin-button">Uitloggen</button>
+        </header>
+
+        <div class="admin-content">
+            <div class="admin-section">
+                <h2>Concerten Beheren</h2>
+                <form id="concert-form" class="admin-form">
+                    <div class="form-group">
+                        <label for="concert-title">Titel:</label>
+                        <input type="text" id="concert-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="concert-date">Datum:</label>
+                        <input type="date" id="concert-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="concert-location">Locatie:</label>
+                        <input type="text" id="concert-location" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="concert-description">Beschrijving:</label>
+                        <textarea id="concert-description" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="concert-image">Afbeelding:</label>
+                        <input type="file" id="concert-image" accept="image/*" required>
+                    </div>
+                    <button type="submit" class="admin-button">Concert Toevoegen</button>
+                </form>
+                <div id="concerts-list" class="admin-list">
+                    <!-- Concerts will be listed here -->
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>Nieuws Beheren</h2>
+                <form id="news-form" class="admin-form">
+                    <div class="form-group">
+                        <label for="news-title">Titel:</label>
+                        <input type="text" id="news-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="news-date">Datum:</label>
+                        <input type="date" id="news-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="news-content">Inhoud:</label>
+                        <textarea id="news-content" required></textarea>
+                    </div>
+                    <button type="submit" class="admin-button">Nieuws Toevoegen</button>
+                </form>
+                <div id="news-list" class="admin-list">
+                    <!-- News items will be listed here -->
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>Galerij Beheren</h2>
+                <form id="gallery-form" class="admin-form">
+                    <div class="form-group">
+                        <label for="gallery-title">Titel:</label>
+                        <input type="text" id="gallery-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gallery-year">Jaar:</label>
+                        <input type="number" id="gallery-year" min="2000" max="2100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gallery-description">Beschrijving:</label>
+                        <textarea id="gallery-description" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="gallery-image">Afbeelding:</label>
+                        <input type="file" id="gallery-image" accept="image/*" required>
+                    </div>
+                    <button type="submit" class="admin-button">Foto Toevoegen</button>
+                </form>
+                <div id="gallery-list" class="admin-list">
+                    <!-- Gallery items will be listed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="admin-dashboard.js"></script>
+</body>
+</html> 
