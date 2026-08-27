@@ -34,7 +34,7 @@ if (contactForm) {
         const message = document.getElementById('message').value.trim();
         const subject = `Contact via website - ${name || 'Onbekend'}`;
         const body = `Naam: ${name}\nEmail: ${email}\n\nBericht:\n${message}`;
-        const mailto = `mailto:info@koor.nl?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const mailto = `mailto:resonanz@live.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         window.location.href = mailto;
     });
 }

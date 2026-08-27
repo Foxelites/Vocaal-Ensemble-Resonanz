@@ -244,6 +244,20 @@ textarea,
     padding: 0 2rem;
 }
 
+.concerts-empty {
+    grid-column: 1 / -1;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--color-ink-muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    padding: 2rem 1.5rem;
+    background: var(--color-elevated);
+    border: 1px dashed var(--color-line);
+    border-radius: var(--radius-card);
+}
+
 .walk-card {
     background: var(--color-elevated);
     border-radius: var(--radius-card);
@@ -492,6 +506,16 @@ button.walk-cta.walk-cta--details:focus-visible {
     color: #4a5568;
     line-height: 1.4;  /* Reduced from 1.6 */
     font-size: 0.95rem;  /* Added smaller font size */
+}
+
+.contact-info a {
+    color: var(--color-brand);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
 }
 
 #contact-form {
@@ -1121,6 +1145,11 @@ section[id] {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 2rem;
+}
+
+.news-grid:has(.news-card:only-child) {
+    grid-template-columns: minmax(300px, 560px);
+    justify-content: center;
 }
 
 .news-card {
